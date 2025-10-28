@@ -1,1 +1,25 @@
-/* CSS document */
+/* styles.css */
+body {
+  padding: 25px;
+  margin: 0;
+  background-color: #ececec; /* light silver */
+  color: #222222;            /* deep charcoal */
+  font-family: Georgia, serif;
+}
+
+nav a {
+  color: #8B2F31;           /* dark brick red */
+  text-decoration: none;
+  font-family: Georgia, serif;
+  margin-right: 15px;
+}
+
+nav a:hover {
+  color: #FF6F20;           /* burnt orange */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #FF6F20;           /* dark burnt orange */
+  font-family: 'Arial Black', Arial, sans-serif;
+}
+
