@@ -1,13 +1,36 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <title>PUT SOMETHING USEFUL HERE!!!</title>
+    <title>Contact Me</title>
+    <link href="css/styles.css" rel="stylesheet">
   </head>
   
   <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
+    <header>
+      <h1>Contact Meg</h1>
+      <nav>
+        <a href="index.html">HOME</a>
+        <a href="projects.html">PROJECTS</a>
+      </nav>
+    </header>
+
+    <main>
+      <p>Put some fun message here.</p>
+
+      <form action="https://wp.zybooks.com/form-viewer.php" method="POST" id="contactForm">
+        <p>Full Name: <input type="text" name="fullName" id="fullName" required></p>
+        <p>Email: <input type="email" name="email" id="email" required></p>
+        <p>Phone: <input type="text" name="phone" id="phone" required></p>
+        <p>Birthdate: <input type="date" name="birthDate" id="birthDate" required></p>
+        <p><input type="submit" value="Submit"></p>
+      </form>
+    </main>
+
+    <footer>
+      <p>Copyright &copy; 2026 Meg Prescott</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
   </body>
 </html>
